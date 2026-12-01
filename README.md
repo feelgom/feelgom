@@ -48,7 +48,7 @@ that gets them shipped—from hands-on 3D computer vision and ML engineering to 
 
 <p align="center">
   <a href="https://github.com/feelgom">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=feelgom&theme=react-dark&hide_border=false" alt="feelgom GitHub activity graph" />
+    <img src="https://raw.githubusercontent.com/feelgom/feelgom/output/activity-graph.svg" alt="feelgom GitHub activity graph" />
   </a>
 </p>
 
